@@ -373,14 +373,8 @@ int main()
     return 0;
 }
 # output:
-0
-7  0  7
-6  7  0  7  6
-5  6  7  0  7  6  5
-4  5  6  7  0  7  6  5  4
-3  4  5  6  7  0  7  6  5  4  3
-2  3  4  5  6  7  0  7  6  5  4  3  2
-1  2  3  4  5  6  7  0  7  6  5  4  3  2  1
+<img width="453" height="233" alt="image" src="https://github.com/user-attachments/assets/49e23f1b-5f9a-4780-be6c-6258ba1b2314" />
+
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
