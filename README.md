@@ -56,6 +56,7 @@
 ### Step 11:
   Stop
 # Program:
+~~~
 #include <stdio.h>
 
 int main()
@@ -84,10 +85,13 @@ int main()
     }
     return 0;
 }
+~~~
 # Output:
+~~~
 Enter marks for Math, Science and English: 80 75 90
 Average marks: 81.67
 Grade: B
+~~~
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -119,6 +123,7 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
 
 # Program:
+~~~
 #include <stdio.h>
 
 int main()
@@ -130,7 +135,9 @@ int main()
 
     return 0;
 }
+~~~
 # Output:
+~~~
 15 x 1 = 15
 15 x 2 = 30
 15 x 3 = 45
@@ -141,6 +148,7 @@ int main()
 15 x 8 = 120
 15 x 9 = 135
 15 x 10 = 150
+~~~
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -183,6 +191,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 7:   
   Stop
 # Program:
+~~~
 #include <stdio.h>
 
 int main()
@@ -209,12 +218,15 @@ int main()
 
     return 0;
 }
+~~~
 # Output:
+~~~
 Enter a number: 7
 7 is a prime number
 
 Enter a number: 12
 12 is not a prime number
+~~~
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -262,6 +274,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+~~~
 #include <stdio.h>
 
 int main()
@@ -293,13 +306,16 @@ int main()
     }
     return 0;
 }
+~~~
 # Output:
+~~~
 Enter n: 5
 12345
 2   4
 3   3
 4   2
 54321
+~~~
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -353,6 +369,7 @@ Enter n: 5
 ### Step 8:
   Stop
 # program:
+~~~
 #include <stdio.h>
 
 int main()
@@ -372,6 +389,7 @@ int main()
     }
     return 0;
 }
+~~~
 # output:
 <img width="453" height="233" alt="image" src="https://github.com/user-attachments/assets/49e23f1b-5f9a-4780-be6c-6258ba1b2314" />
 
